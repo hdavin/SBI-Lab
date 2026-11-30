@@ -1,0 +1,5 @@
+PASS: original non-risk trials/summaries unchanged; nested-risk and density summaries match sources
+Original non-risk rows retained: 41900
+Nested experiment-2 rows: 96000
+Previously computed density rows added: 800
+Total rows: 138700

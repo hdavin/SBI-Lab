@@ -1,0 +1,1242 @@
+Synthetic runtime comparison: 100 sizes, 10 test snapshots/size.
+Serial inference, one compute thread; training/generation/scoring excluded.
+Output: /Users/devin/Desktop/APT_IEEE_Main_Compare 2/Runtime_20261026_094426_512
+正在使用 'Processes' 配置文件启动并行池(parpool)...
+已连接到具有 4 个工作单元的并行池。
+Parallel execution: 4 process workers.
+Runtime reference training: N=1000, 90 attacks, 49 SBI candidates.
+Runtime SBI training: 1/4410 complete
+Runtime SBI training: 127/4410 complete
+Runtime SBI training: 262/4410 complete
+Runtime SBI training: 430/4410 complete
+Runtime SBI training: 616/4410 complete
+Runtime SBI training: 782/4410 complete
+Runtime SBI training: 891/4410 complete
+Runtime SBI training: 1088/4410 complete
+Runtime SBI training: 1282/4410 complete
+Runtime SBI training: 1415/4410 complete
+Runtime SBI training: 1550/4410 complete
+Runtime SBI training: 1674/4410 complete
+Runtime SBI training: 1852/4410 complete
+Runtime SBI training: 2022/4410 complete
+Runtime SBI training: 2196/4410 complete
+Runtime SBI training: 2355/4410 complete
+Runtime SBI training: 2490/4410 complete
+Runtime SBI training: 2664/4410 complete
+Runtime SBI training: 2823/4410 complete
+Runtime SBI training: 2983/4410 complete
+Runtime SBI training: 3150/4410 complete
+Runtime SBI training: 3280/4410 complete
+Runtime SBI training: 3422/4410 complete
+Runtime SBI training: 3556/4410 complete
+Runtime SBI training: 3713/4410 complete
+Runtime SBI training: 3851/4410 complete
+Runtime SBI training: 3990/4410 complete
+Runtime SBI training: 4138/4410 complete
+Runtime SBI training: 4266/4410 complete
+Runtime SBI training: 4373/4410 complete
+Runtime SBI training: 4410/4410 complete
+  BAG training MSE 0.024464 (particle approximation)
+Runtime fixed beta=2, lambda=2.83333; BAG particles=256, steps=4.
+
+N=100, edges=257, mean degree=5.140; warming up each method.
+  N=100 test 1/10 complete.
+  N=100 test 2/10 complete.
+  N=100 test 3/10 complete.
+  N=100 test 4/10 complete.
+  N=100 test 5/10 complete.
+  N=100 test 6/10 complete.
+  N=100 test 7/10 complete.
+  N=100 test 8/10 complete.
+  N=100 test 9/10 complete.
+  N=100 test 10/10 complete.
+
+N=200, edges=523, mean degree=5.230; warming up each method.
+  N=200 test 1/10 complete.
+  N=200 test 2/10 complete.
+  N=200 test 3/10 complete.
+  N=200 test 4/10 complete.
+  N=200 test 5/10 complete.
+  N=200 test 6/10 complete.
+  N=200 test 7/10 complete.
+  N=200 test 8/10 complete.
+  N=200 test 9/10 complete.
+  N=200 test 10/10 complete.
+
+N=300, edges=875, mean degree=5.833; warming up each method.
+  N=300 test 1/10 complete.
+  N=300 test 2/10 complete.
+  N=300 test 3/10 complete.
+  N=300 test 4/10 complete.
+  N=300 test 5/10 complete.
+  N=300 test 6/10 complete.
+  N=300 test 7/10 complete.
+  N=300 test 8/10 complete.
+  N=300 test 9/10 complete.
+  N=300 test 10/10 complete.
+
+N=400, edges=1163, mean degree=5.815; warming up each method.
+  N=400 test 1/10 complete.
+  N=400 test 2/10 complete.
+  N=400 test 3/10 complete.
+  N=400 test 4/10 complete.
+  N=400 test 5/10 complete.
+  N=400 test 6/10 complete.
+  N=400 test 7/10 complete.
+  N=400 test 8/10 complete.
+  N=400 test 9/10 complete.
+  N=400 test 10/10 complete.
+
+N=500, edges=1350, mean degree=5.400; warming up each method.
+  N=500 test 1/10 complete.
+  N=500 test 2/10 complete.
+  N=500 test 3/10 complete.
+  N=500 test 4/10 complete.
+  N=500 test 5/10 complete.
+  N=500 test 6/10 complete.
+  N=500 test 7/10 complete.
+  N=500 test 8/10 complete.
+  N=500 test 9/10 complete.
+  N=500 test 10/10 complete.
+
+N=600, edges=1745, mean degree=5.817; warming up each method.
+  N=600 test 1/10 complete.
+  N=600 test 2/10 complete.
+  N=600 test 3/10 complete.
+  N=600 test 4/10 complete.
+  N=600 test 5/10 complete.
+  N=600 test 6/10 complete.
+  N=600 test 7/10 complete.
+  N=600 test 8/10 complete.
+  N=600 test 9/10 complete.
+  N=600 test 10/10 complete.
+
+N=700, edges=2055, mean degree=5.871; warming up each method.
+  N=700 test 1/10 complete.
+  N=700 test 2/10 complete.
+  N=700 test 3/10 complete.
+  N=700 test 4/10 complete.
+  N=700 test 5/10 complete.
+  N=700 test 6/10 complete.
+  N=700 test 7/10 complete.
+  N=700 test 8/10 complete.
+  N=700 test 9/10 complete.
+  N=700 test 10/10 complete.
+
+N=800, edges=2394, mean degree=5.985; warming up each method.
+  N=800 test 1/10 complete.
+  N=800 test 2/10 complete.
+  N=800 test 3/10 complete.
+  N=800 test 4/10 complete.
+  N=800 test 5/10 complete.
+  N=800 test 6/10 complete.
+  N=800 test 7/10 complete.
+  N=800 test 8/10 complete.
+  N=800 test 9/10 complete.
+  N=800 test 10/10 complete.
+
+N=900, edges=2486, mean degree=5.524; warming up each method.
+  N=900 test 1/10 complete.
+  N=900 test 2/10 complete.
+  N=900 test 3/10 complete.
+  N=900 test 4/10 complete.
+  N=900 test 5/10 complete.
+  N=900 test 6/10 complete.
+  N=900 test 7/10 complete.
+  N=900 test 8/10 complete.
+  N=900 test 9/10 complete.
+  N=900 test 10/10 complete.
+
+N=1000, edges=2895, mean degree=5.790; warming up each method.
+  N=1000 test 1/10 complete.
+  N=1000 test 2/10 complete.
+  N=1000 test 3/10 complete.
+  N=1000 test 4/10 complete.
+  N=1000 test 5/10 complete.
+  N=1000 test 6/10 complete.
+  N=1000 test 7/10 complete.
+  N=1000 test 8/10 complete.
+  N=1000 test 9/10 complete.
+  N=1000 test 10/10 complete.
+
+N=1100, edges=3216, mean degree=5.847; warming up each method.
+  N=1100 test 1/10 complete.
+  N=1100 test 2/10 complete.
+  N=1100 test 3/10 complete.
+  N=1100 test 4/10 complete.
+  N=1100 test 5/10 complete.
+  N=1100 test 6/10 complete.
+  N=1100 test 7/10 complete.
+  N=1100 test 8/10 complete.
+  N=1100 test 9/10 complete.
+  N=1100 test 10/10 complete.
+
+N=1200, edges=3447, mean degree=5.745; warming up each method.
+  N=1200 test 1/10 complete.
+  N=1200 test 2/10 complete.
+  N=1200 test 3/10 complete.
+  N=1200 test 4/10 complete.
+  N=1200 test 5/10 complete.
+  N=1200 test 6/10 complete.
+  N=1200 test 7/10 complete.
+  N=1200 test 8/10 complete.
+  N=1200 test 9/10 complete.
+  N=1200 test 10/10 complete.
+
+N=1300, edges=3696, mean degree=5.686; warming up each method.
+  N=1300 test 1/10 complete.
+  N=1300 test 2/10 complete.
+  N=1300 test 3/10 complete.
+  N=1300 test 4/10 complete.
+  N=1300 test 5/10 complete.
+  N=1300 test 6/10 complete.
+  N=1300 test 7/10 complete.
+  N=1300 test 8/10 complete.
+  N=1300 test 9/10 complete.
+  N=1300 test 10/10 complete.
+
+N=1400, edges=4220, mean degree=6.029; warming up each method.
+  N=1400 test 1/10 complete.
+  N=1400 test 2/10 complete.
+  N=1400 test 3/10 complete.
+  N=1400 test 4/10 complete.
+  N=1400 test 5/10 complete.
+  N=1400 test 6/10 complete.
+  N=1400 test 7/10 complete.
+  N=1400 test 8/10 complete.
+  N=1400 test 9/10 complete.
+  N=1400 test 10/10 complete.
+
+N=1500, edges=4335, mean degree=5.780; warming up each method.
+  N=1500 test 1/10 complete.
+  N=1500 test 2/10 complete.
+  N=1500 test 3/10 complete.
+  N=1500 test 4/10 complete.
+  N=1500 test 5/10 complete.
+  N=1500 test 6/10 complete.
+  N=1500 test 7/10 complete.
+  N=1500 test 8/10 complete.
+  N=1500 test 9/10 complete.
+  N=1500 test 10/10 complete.
+
+N=1600, edges=4546, mean degree=5.683; warming up each method.
+  N=1600 test 1/10 complete.
+  N=1600 test 2/10 complete.
+  N=1600 test 3/10 complete.
+  N=1600 test 4/10 complete.
+  N=1600 test 5/10 complete.
+  N=1600 test 6/10 complete.
+  N=1600 test 7/10 complete.
+  N=1600 test 8/10 complete.
+  N=1600 test 9/10 complete.
+  N=1600 test 10/10 complete.
+
+N=1700, edges=4827, mean degree=5.679; warming up each method.
+  N=1700 test 1/10 complete.
+  N=1700 test 2/10 complete.
+  N=1700 test 3/10 complete.
+  N=1700 test 4/10 complete.
+  N=1700 test 5/10 complete.
+  N=1700 test 6/10 complete.
+  N=1700 test 7/10 complete.
+  N=1700 test 8/10 complete.
+  N=1700 test 9/10 complete.
+  N=1700 test 10/10 complete.
+
+N=1800, edges=5313, mean degree=5.903; warming up each method.
+  N=1800 test 1/10 complete.
+  N=1800 test 2/10 complete.
+  N=1800 test 3/10 complete.
+  N=1800 test 4/10 complete.
+  N=1800 test 5/10 complete.
+  N=1800 test 6/10 complete.
+  N=1800 test 7/10 complete.
+  N=1800 test 8/10 complete.
+  N=1800 test 9/10 complete.
+  N=1800 test 10/10 complete.
+
+N=1900, edges=5387, mean degree=5.671; warming up each method.
+  N=1900 test 1/10 complete.
+  N=1900 test 2/10 complete.
+  N=1900 test 3/10 complete.
+  N=1900 test 4/10 complete.
+  N=1900 test 5/10 complete.
+  N=1900 test 6/10 complete.
+  N=1900 test 7/10 complete.
+  N=1900 test 8/10 complete.
+  N=1900 test 9/10 complete.
+  N=1900 test 10/10 complete.
+
+N=2000, edges=5814, mean degree=5.814; warming up each method.
+  N=2000 test 1/10 complete.
+  N=2000 test 2/10 complete.
+  N=2000 test 3/10 complete.
+  N=2000 test 4/10 complete.
+  N=2000 test 5/10 complete.
+  N=2000 test 6/10 complete.
+  N=2000 test 7/10 complete.
+  N=2000 test 8/10 complete.
+  N=2000 test 9/10 complete.
+  N=2000 test 10/10 complete.
+
+N=2100, edges=6324, mean degree=6.023; warming up each method.
+  N=2100 test 1/10 complete.
+  N=2100 test 2/10 complete.
+  N=2100 test 3/10 complete.
+  N=2100 test 4/10 complete.
+  N=2100 test 5/10 complete.
+  N=2100 test 6/10 complete.
+  N=2100 test 7/10 complete.
+  N=2100 test 8/10 complete.
+  N=2100 test 9/10 complete.
+  N=2100 test 10/10 complete.
+
+N=2200, edges=6581, mean degree=5.983; warming up each method.
+  N=2200 test 1/10 complete.
+  N=2200 test 2/10 complete.
+  N=2200 test 3/10 complete.
+  N=2200 test 4/10 complete.
+  N=2200 test 5/10 complete.
+  N=2200 test 6/10 complete.
+  N=2200 test 7/10 complete.
+  N=2200 test 8/10 complete.
+  N=2200 test 9/10 complete.
+  N=2200 test 10/10 complete.
+
+N=2300, edges=6834, mean degree=5.943; warming up each method.
+  N=2300 test 1/10 complete.
+  N=2300 test 2/10 complete.
+  N=2300 test 3/10 complete.
+  N=2300 test 4/10 complete.
+  N=2300 test 5/10 complete.
+  N=2300 test 6/10 complete.
+  N=2300 test 7/10 complete.
+  N=2300 test 8/10 complete.
+  N=2300 test 9/10 complete.
+  N=2300 test 10/10 complete.
+
+N=2400, edges=7088, mean degree=5.907; warming up each method.
+  N=2400 test 1/10 complete.
+  N=2400 test 2/10 complete.
+  N=2400 test 3/10 complete.
+  N=2400 test 4/10 complete.
+  N=2400 test 5/10 complete.
+  N=2400 test 6/10 complete.
+  N=2400 test 7/10 complete.
+  N=2400 test 8/10 complete.
+  N=2400 test 9/10 complete.
+  N=2400 test 10/10 complete.
+
+N=2500, edges=7193, mean degree=5.754; warming up each method.
+  N=2500 test 1/10 complete.
+  N=2500 test 2/10 complete.
+  N=2500 test 3/10 complete.
+  N=2500 test 4/10 complete.
+  N=2500 test 5/10 complete.
+  N=2500 test 6/10 complete.
+  N=2500 test 7/10 complete.
+  N=2500 test 8/10 complete.
+  N=2500 test 9/10 complete.
+  N=2500 test 10/10 complete.
+
+N=2600, edges=7538, mean degree=5.798; warming up each method.
+  N=2600 test 1/10 complete.
+  N=2600 test 2/10 complete.
+  N=2600 test 3/10 complete.
+  N=2600 test 4/10 complete.
+  N=2600 test 5/10 complete.
+  N=2600 test 6/10 complete.
+  N=2600 test 7/10 complete.
+  N=2600 test 8/10 complete.
+  N=2600 test 9/10 complete.
+  N=2600 test 10/10 complete.
+
+N=2700, edges=7820, mean degree=5.793; warming up each method.
+  N=2700 test 1/10 complete.
+  N=2700 test 2/10 complete.
+  N=2700 test 3/10 complete.
+  N=2700 test 4/10 complete.
+  N=2700 test 5/10 complete.
+  N=2700 test 6/10 complete.
+  N=2700 test 7/10 complete.
+  N=2700 test 8/10 complete.
+  N=2700 test 9/10 complete.
+  N=2700 test 10/10 complete.
+
+N=2800, edges=8221, mean degree=5.872; warming up each method.
+  N=2800 test 1/10 complete.
+  N=2800 test 2/10 complete.
+  N=2800 test 3/10 complete.
+  N=2800 test 4/10 complete.
+  N=2800 test 5/10 complete.
+  N=2800 test 6/10 complete.
+  N=2800 test 7/10 complete.
+  N=2800 test 8/10 complete.
+  N=2800 test 9/10 complete.
+  N=2800 test 10/10 complete.
+
+N=2900, edges=8458, mean degree=5.833; warming up each method.
+  N=2900 test 1/10 complete.
+  N=2900 test 2/10 complete.
+  N=2900 test 3/10 complete.
+  N=2900 test 4/10 complete.
+  N=2900 test 5/10 complete.
+  N=2900 test 6/10 complete.
+  N=2900 test 7/10 complete.
+  N=2900 test 8/10 complete.
+  N=2900 test 9/10 complete.
+  N=2900 test 10/10 complete.
+
+N=3000, edges=8827, mean degree=5.885; warming up each method.
+  N=3000 test 1/10 complete.
+  N=3000 test 2/10 complete.
+  N=3000 test 3/10 complete.
+  N=3000 test 4/10 complete.
+  N=3000 test 5/10 complete.
+  N=3000 test 6/10 complete.
+  N=3000 test 7/10 complete.
+  N=3000 test 8/10 complete.
+  N=3000 test 9/10 complete.
+  N=3000 test 10/10 complete.
+
+N=3100, edges=9213, mean degree=5.944; warming up each method.
+  N=3100 test 1/10 complete.
+  N=3100 test 2/10 complete.
+  N=3100 test 3/10 complete.
+  N=3100 test 4/10 complete.
+  N=3100 test 5/10 complete.
+  N=3100 test 6/10 complete.
+  N=3100 test 7/10 complete.
+  N=3100 test 8/10 complete.
+  N=3100 test 9/10 complete.
+  N=3100 test 10/10 complete.
+
+N=3200, edges=9480, mean degree=5.925; warming up each method.
+  N=3200 test 1/10 complete.
+  N=3200 test 2/10 complete.
+  N=3200 test 3/10 complete.
+  N=3200 test 4/10 complete.
+  N=3200 test 5/10 complete.
+  N=3200 test 6/10 complete.
+  N=3200 test 7/10 complete.
+  N=3200 test 8/10 complete.
+  N=3200 test 9/10 complete.
+  N=3200 test 10/10 complete.
+
+N=3300, edges=9712, mean degree=5.886; warming up each method.
+  N=3300 test 1/10 complete.
+  N=3300 test 2/10 complete.
+  N=3300 test 3/10 complete.
+  N=3300 test 4/10 complete.
+  N=3300 test 5/10 complete.
+  N=3300 test 6/10 complete.
+  N=3300 test 7/10 complete.
+  N=3300 test 8/10 complete.
+  N=3300 test 9/10 complete.
+  N=3300 test 10/10 complete.
+
+N=3400, edges=10050, mean degree=5.912; warming up each method.
+  N=3400 test 1/10 complete.
+  N=3400 test 2/10 complete.
+  N=3400 test 3/10 complete.
+  N=3400 test 4/10 complete.
+  N=3400 test 5/10 complete.
+  N=3400 test 6/10 complete.
+  N=3400 test 7/10 complete.
+  N=3400 test 8/10 complete.
+  N=3400 test 9/10 complete.
+  N=3400 test 10/10 complete.
+
+N=3500, edges=10443, mean degree=5.967; warming up each method.
+  N=3500 test 1/10 complete.
+  N=3500 test 2/10 complete.
+  N=3500 test 3/10 complete.
+  N=3500 test 4/10 complete.
+  N=3500 test 5/10 complete.
+  N=3500 test 6/10 complete.
+  N=3500 test 7/10 complete.
+  N=3500 test 8/10 complete.
+  N=3500 test 9/10 complete.
+  N=3500 test 10/10 complete.
+
+N=3600, edges=10684, mean degree=5.936; warming up each method.
+  N=3600 test 1/10 complete.
+  N=3600 test 2/10 complete.
+  N=3600 test 3/10 complete.
+  N=3600 test 4/10 complete.
+  N=3600 test 5/10 complete.
+  N=3600 test 6/10 complete.
+  N=3600 test 7/10 complete.
+  N=3600 test 8/10 complete.
+  N=3600 test 9/10 complete.
+  N=3600 test 10/10 complete.
+
+N=3700, edges=10938, mean degree=5.912; warming up each method.
+  N=3700 test 1/10 complete.
+  N=3700 test 2/10 complete.
+  N=3700 test 3/10 complete.
+  N=3700 test 4/10 complete.
+  N=3700 test 5/10 complete.
+  N=3700 test 6/10 complete.
+  N=3700 test 7/10 complete.
+  N=3700 test 8/10 complete.
+  N=3700 test 9/10 complete.
+  N=3700 test 10/10 complete.
+
+N=3800, edges=11049, mean degree=5.815; warming up each method.
+  N=3800 test 1/10 complete.
+  N=3800 test 2/10 complete.
+  N=3800 test 3/10 complete.
+  N=3800 test 4/10 complete.
+  N=3800 test 5/10 complete.
+  N=3800 test 6/10 complete.
+  N=3800 test 7/10 complete.
+  N=3800 test 8/10 complete.
+  N=3800 test 9/10 complete.
+  N=3800 test 10/10 complete.
+
+N=3900, edges=11470, mean degree=5.882; warming up each method.
+  N=3900 test 1/10 complete.
+  N=3900 test 2/10 complete.
+  N=3900 test 3/10 complete.
+  N=3900 test 4/10 complete.
+  N=3900 test 5/10 complete.
+  N=3900 test 6/10 complete.
+  N=3900 test 7/10 complete.
+  N=3900 test 8/10 complete.
+  N=3900 test 9/10 complete.
+  N=3900 test 10/10 complete.
+
+N=4000, edges=11847, mean degree=5.923; warming up each method.
+  N=4000 test 1/10 complete.
+  N=4000 test 2/10 complete.
+  N=4000 test 3/10 complete.
+  N=4000 test 4/10 complete.
+  N=4000 test 5/10 complete.
+  N=4000 test 6/10 complete.
+  N=4000 test 7/10 complete.
+  N=4000 test 8/10 complete.
+  N=4000 test 9/10 complete.
+  N=4000 test 10/10 complete.
+
+N=4100, edges=12206, mean degree=5.954; warming up each method.
+  N=4100 test 1/10 complete.
+  N=4100 test 2/10 complete.
+  N=4100 test 3/10 complete.
+  N=4100 test 4/10 complete.
+  N=4100 test 5/10 complete.
+  N=4100 test 6/10 complete.
+  N=4100 test 7/10 complete.
+  N=4100 test 8/10 complete.
+  N=4100 test 9/10 complete.
+  N=4100 test 10/10 complete.
+
+N=4200, edges=12291, mean degree=5.853; warming up each method.
+  N=4200 test 1/10 complete.
+  N=4200 test 2/10 complete.
+  N=4200 test 3/10 complete.
+  N=4200 test 4/10 complete.
+  N=4200 test 5/10 complete.
+  N=4200 test 6/10 complete.
+  N=4200 test 7/10 complete.
+  N=4200 test 8/10 complete.
+  N=4200 test 9/10 complete.
+  N=4200 test 10/10 complete.
+
+N=4300, edges=12622, mean degree=5.871; warming up each method.
+  N=4300 test 1/10 complete.
+  N=4300 test 2/10 complete.
+  N=4300 test 3/10 complete.
+  N=4300 test 4/10 complete.
+  N=4300 test 5/10 complete.
+  N=4300 test 6/10 complete.
+  N=4300 test 7/10 complete.
+  N=4300 test 8/10 complete.
+  N=4300 test 9/10 complete.
+  N=4300 test 10/10 complete.
+
+N=4400, edges=12922, mean degree=5.874; warming up each method.
+  N=4400 test 1/10 complete.
+  N=4400 test 2/10 complete.
+  N=4400 test 3/10 complete.
+  N=4400 test 4/10 complete.
+  N=4400 test 5/10 complete.
+  N=4400 test 6/10 complete.
+  N=4400 test 7/10 complete.
+  N=4400 test 8/10 complete.
+  N=4400 test 9/10 complete.
+  N=4400 test 10/10 complete.
+
+N=4500, edges=13335, mean degree=5.927; warming up each method.
+  N=4500 test 1/10 complete.
+  N=4500 test 2/10 complete.
+  N=4500 test 3/10 complete.
+  N=4500 test 4/10 complete.
+  N=4500 test 5/10 complete.
+  N=4500 test 6/10 complete.
+  N=4500 test 7/10 complete.
+  N=4500 test 8/10 complete.
+  N=4500 test 9/10 complete.
+  N=4500 test 10/10 complete.
+
+N=4600, edges=13409, mean degree=5.830; warming up each method.
+  N=4600 test 1/10 complete.
+  N=4600 test 2/10 complete.
+  N=4600 test 3/10 complete.
+  N=4600 test 4/10 complete.
+  N=4600 test 5/10 complete.
+  N=4600 test 6/10 complete.
+  N=4600 test 7/10 complete.
+  N=4600 test 8/10 complete.
+  N=4600 test 9/10 complete.
+  N=4600 test 10/10 complete.
+
+N=4700, edges=13662, mean degree=5.814; warming up each method.
+  N=4700 test 1/10 complete.
+  N=4700 test 2/10 complete.
+  N=4700 test 3/10 complete.
+  N=4700 test 4/10 complete.
+  N=4700 test 5/10 complete.
+  N=4700 test 6/10 complete.
+  N=4700 test 7/10 complete.
+  N=4700 test 8/10 complete.
+  N=4700 test 9/10 complete.
+  N=4700 test 10/10 complete.
+
+N=4800, edges=14358, mean degree=5.982; warming up each method.
+  N=4800 test 1/10 complete.
+  N=4800 test 2/10 complete.
+  N=4800 test 3/10 complete.
+  N=4800 test 4/10 complete.
+  N=4800 test 5/10 complete.
+  N=4800 test 6/10 complete.
+  N=4800 test 7/10 complete.
+  N=4800 test 8/10 complete.
+  N=4800 test 9/10 complete.
+  N=4800 test 10/10 complete.
+
+N=4900, edges=14508, mean degree=5.922; warming up each method.
+  N=4900 test 1/10 complete.
+  N=4900 test 2/10 complete.
+  N=4900 test 3/10 complete.
+  N=4900 test 4/10 complete.
+  N=4900 test 5/10 complete.
+  N=4900 test 6/10 complete.
+  N=4900 test 7/10 complete.
+  N=4900 test 8/10 complete.
+  N=4900 test 9/10 complete.
+  N=4900 test 10/10 complete.
+
+N=5000, edges=14834, mean degree=5.934; warming up each method.
+  N=5000 test 1/10 complete.
+  N=5000 test 2/10 complete.
+  N=5000 test 3/10 complete.
+  N=5000 test 4/10 complete.
+  N=5000 test 5/10 complete.
+  N=5000 test 6/10 complete.
+  N=5000 test 7/10 complete.
+  N=5000 test 8/10 complete.
+  N=5000 test 9/10 complete.
+  N=5000 test 10/10 complete.
+
+N=5100, edges=15128, mean degree=5.933; warming up each method.
+  N=5100 test 1/10 complete.
+  N=5100 test 2/10 complete.
+  N=5100 test 3/10 complete.
+  N=5100 test 4/10 complete.
+  N=5100 test 5/10 complete.
+  N=5100 test 6/10 complete.
+  N=5100 test 7/10 complete.
+  N=5100 test 8/10 complete.
+  N=5100 test 9/10 complete.
+  N=5100 test 10/10 complete.
+
+N=5200, edges=15361, mean degree=5.908; warming up each method.
+  N=5200 test 1/10 complete.
+  N=5200 test 2/10 complete.
+  N=5200 test 3/10 complete.
+  N=5200 test 4/10 complete.
+  N=5200 test 5/10 complete.
+  N=5200 test 6/10 complete.
+  N=5200 test 7/10 complete.
+  N=5200 test 8/10 complete.
+  N=5200 test 9/10 complete.
+  N=5200 test 10/10 complete.
+
+N=5300, edges=15399, mean degree=5.811; warming up each method.
+  N=5300 test 1/10 complete.
+  N=5300 test 2/10 complete.
+  N=5300 test 3/10 complete.
+  N=5300 test 4/10 complete.
+  N=5300 test 5/10 complete.
+  N=5300 test 6/10 complete.
+  N=5300 test 7/10 complete.
+  N=5300 test 8/10 complete.
+  N=5300 test 9/10 complete.
+  N=5300 test 10/10 complete.
+
+N=5400, edges=15881, mean degree=5.882; warming up each method.
+  N=5400 test 1/10 complete.
+  N=5400 test 2/10 complete.
+  N=5400 test 3/10 complete.
+  N=5400 test 4/10 complete.
+  N=5400 test 5/10 complete.
+  N=5400 test 6/10 complete.
+  N=5400 test 7/10 complete.
+  N=5400 test 8/10 complete.
+  N=5400 test 9/10 complete.
+  N=5400 test 10/10 complete.
+
+N=5500, edges=16398, mean degree=5.963; warming up each method.
+  N=5500 test 1/10 complete.
+  N=5500 test 2/10 complete.
+  N=5500 test 3/10 complete.
+  N=5500 test 4/10 complete.
+  N=5500 test 5/10 complete.
+  N=5500 test 6/10 complete.
+  N=5500 test 7/10 complete.
+  N=5500 test 8/10 complete.
+  N=5500 test 9/10 complete.
+  N=5500 test 10/10 complete.
+
+N=5600, edges=16728, mean degree=5.974; warming up each method.
+  N=5600 test 1/10 complete.
+  N=5600 test 2/10 complete.
+  N=5600 test 3/10 complete.
+  N=5600 test 4/10 complete.
+  N=5600 test 5/10 complete.
+  N=5600 test 6/10 complete.
+  N=5600 test 7/10 complete.
+  N=5600 test 8/10 complete.
+  N=5600 test 9/10 complete.
+  N=5600 test 10/10 complete.
+
+N=5700, edges=17088, mean degree=5.996; warming up each method.
+  N=5700 test 1/10 complete.
+  N=5700 test 2/10 complete.
+  N=5700 test 3/10 complete.
+  N=5700 test 4/10 complete.
+  N=5700 test 5/10 complete.
+  N=5700 test 6/10 complete.
+  N=5700 test 7/10 complete.
+  N=5700 test 8/10 complete.
+  N=5700 test 9/10 complete.
+  N=5700 test 10/10 complete.
+
+N=5800, edges=17382, mean degree=5.994; warming up each method.
+  N=5800 test 1/10 complete.
+  N=5800 test 2/10 complete.
+  N=5800 test 3/10 complete.
+  N=5800 test 4/10 complete.
+  N=5800 test 5/10 complete.
+  N=5800 test 6/10 complete.
+  N=5800 test 7/10 complete.
+  N=5800 test 8/10 complete.
+  N=5800 test 9/10 complete.
+  N=5800 test 10/10 complete.
+
+N=5900, edges=17219, mean degree=5.837; warming up each method.
+  N=5900 test 1/10 complete.
+  N=5900 test 2/10 complete.
+  N=5900 test 3/10 complete.
+  N=5900 test 4/10 complete.
+  N=5900 test 5/10 complete.
+  N=5900 test 6/10 complete.
+  N=5900 test 7/10 complete.
+  N=5900 test 8/10 complete.
+  N=5900 test 9/10 complete.
+  N=5900 test 10/10 complete.
+
+N=6000, edges=17791, mean degree=5.930; warming up each method.
+  N=6000 test 1/10 complete.
+  N=6000 test 2/10 complete.
+  N=6000 test 3/10 complete.
+  N=6000 test 4/10 complete.
+  N=6000 test 5/10 complete.
+  N=6000 test 6/10 complete.
+  N=6000 test 7/10 complete.
+  N=6000 test 8/10 complete.
+  N=6000 test 9/10 complete.
+  N=6000 test 10/10 complete.
+
+N=6100, edges=17887, mean degree=5.865; warming up each method.
+  N=6100 test 1/10 complete.
+  N=6100 test 2/10 complete.
+  N=6100 test 3/10 complete.
+  N=6100 test 4/10 complete.
+  N=6100 test 5/10 complete.
+  N=6100 test 6/10 complete.
+  N=6100 test 7/10 complete.
+  N=6100 test 8/10 complete.
+  N=6100 test 9/10 complete.
+  N=6100 test 10/10 complete.
+
+N=6200, edges=18301, mean degree=5.904; warming up each method.
+  N=6200 test 1/10 complete.
+  N=6200 test 2/10 complete.
+  N=6200 test 3/10 complete.
+  N=6200 test 4/10 complete.
+  N=6200 test 5/10 complete.
+  N=6200 test 6/10 complete.
+  N=6200 test 7/10 complete.
+  N=6200 test 8/10 complete.
+  N=6200 test 9/10 complete.
+  N=6200 test 10/10 complete.
+
+N=6300, edges=18613, mean degree=5.909; warming up each method.
+  N=6300 test 1/10 complete.
+  N=6300 test 2/10 complete.
+  N=6300 test 3/10 complete.
+  N=6300 test 4/10 complete.
+  N=6300 test 5/10 complete.
+  N=6300 test 6/10 complete.
+  N=6300 test 7/10 complete.
+  N=6300 test 8/10 complete.
+  N=6300 test 9/10 complete.
+  N=6300 test 10/10 complete.
+
+N=6400, edges=19006, mean degree=5.939; warming up each method.
+  N=6400 test 1/10 complete.
+  N=6400 test 2/10 complete.
+  N=6400 test 3/10 complete.
+  N=6400 test 4/10 complete.
+  N=6400 test 5/10 complete.
+  N=6400 test 6/10 complete.
+  N=6400 test 7/10 complete.
+  N=6400 test 8/10 complete.
+  N=6400 test 9/10 complete.
+  N=6400 test 10/10 complete.
+
+N=6500, edges=19235, mean degree=5.918; warming up each method.
+  N=6500 test 1/10 complete.
+  N=6500 test 2/10 complete.
+  N=6500 test 3/10 complete.
+  N=6500 test 4/10 complete.
+  N=6500 test 5/10 complete.
+  N=6500 test 6/10 complete.
+  N=6500 test 7/10 complete.
+  N=6500 test 8/10 complete.
+  N=6500 test 9/10 complete.
+  N=6500 test 10/10 complete.
+
+N=6600, edges=19719, mean degree=5.975; warming up each method.
+  N=6600 test 1/10 complete.
+  N=6600 test 2/10 complete.
+  N=6600 test 3/10 complete.
+  N=6600 test 4/10 complete.
+  N=6600 test 5/10 complete.
+  N=6600 test 6/10 complete.
+  N=6600 test 7/10 complete.
+  N=6600 test 8/10 complete.
+  N=6600 test 9/10 complete.
+  N=6600 test 10/10 complete.
+
+N=6700, edges=19950, mean degree=5.955; warming up each method.
+  N=6700 test 1/10 complete.
+  N=6700 test 2/10 complete.
+  N=6700 test 3/10 complete.
+  N=6700 test 4/10 complete.
+  N=6700 test 5/10 complete.
+  N=6700 test 6/10 complete.
+  N=6700 test 7/10 complete.
+  N=6700 test 8/10 complete.
+  N=6700 test 9/10 complete.
+  N=6700 test 10/10 complete.
+
+N=6800, edges=20122, mean degree=5.918; warming up each method.
+  N=6800 test 1/10 complete.
+  N=6800 test 2/10 complete.
+  N=6800 test 3/10 complete.
+  N=6800 test 4/10 complete.
+  N=6800 test 5/10 complete.
+  N=6800 test 6/10 complete.
+  N=6800 test 7/10 complete.
+  N=6800 test 8/10 complete.
+  N=6800 test 9/10 complete.
+  N=6800 test 10/10 complete.
+
+N=6900, edges=20523, mean degree=5.949; warming up each method.
+  N=6900 test 1/10 complete.
+  N=6900 test 2/10 complete.
+  N=6900 test 3/10 complete.
+  N=6900 test 4/10 complete.
+  N=6900 test 5/10 complete.
+  N=6900 test 6/10 complete.
+  N=6900 test 7/10 complete.
+  N=6900 test 8/10 complete.
+  N=6900 test 9/10 complete.
+  N=6900 test 10/10 complete.
+
+N=7000, edges=20822, mean degree=5.949; warming up each method.
+  N=7000 test 1/10 complete.
+  N=7000 test 2/10 complete.
+  N=7000 test 3/10 complete.
+  N=7000 test 4/10 complete.
+  N=7000 test 5/10 complete.
+  N=7000 test 6/10 complete.
+  N=7000 test 7/10 complete.
+  N=7000 test 8/10 complete.
+  N=7000 test 9/10 complete.
+  N=7000 test 10/10 complete.
+
+N=7100, edges=21306, mean degree=6.002; warming up each method.
+  N=7100 test 1/10 complete.
+  N=7100 test 2/10 complete.
+  N=7100 test 3/10 complete.
+  N=7100 test 4/10 complete.
+  N=7100 test 5/10 complete.
+  N=7100 test 6/10 complete.
+  N=7100 test 7/10 complete.
+  N=7100 test 8/10 complete.
+  N=7100 test 9/10 complete.
+  N=7100 test 10/10 complete.
+
+N=7200, edges=21317, mean degree=5.921; warming up each method.
+  N=7200 test 1/10 complete.
+  N=7200 test 2/10 complete.
+  N=7200 test 3/10 complete.
+  N=7200 test 4/10 complete.
+  N=7200 test 5/10 complete.
+  N=7200 test 6/10 complete.
+  N=7200 test 7/10 complete.
+  N=7200 test 8/10 complete.
+  N=7200 test 9/10 complete.
+  N=7200 test 10/10 complete.
+
+N=7300, edges=21608, mean degree=5.920; warming up each method.
+  N=7300 test 1/10 complete.
+  N=7300 test 2/10 complete.
+  N=7300 test 3/10 complete.
+  N=7300 test 4/10 complete.
+  N=7300 test 5/10 complete.
+  N=7300 test 6/10 complete.
+  N=7300 test 7/10 complete.
+  N=7300 test 8/10 complete.
+  N=7300 test 9/10 complete.
+  N=7300 test 10/10 complete.
+
+N=7400, edges=22082, mean degree=5.968; warming up each method.
+  N=7400 test 1/10 complete.
+  N=7400 test 2/10 complete.
+  N=7400 test 3/10 complete.
+  N=7400 test 4/10 complete.
+  N=7400 test 5/10 complete.
+  N=7400 test 6/10 complete.
+  N=7400 test 7/10 complete.
+  N=7400 test 8/10 complete.
+  N=7400 test 9/10 complete.
+  N=7400 test 10/10 complete.
+
+N=7500, edges=22133, mean degree=5.902; warming up each method.
+  N=7500 test 1/10 complete.
+  N=7500 test 2/10 complete.
+  N=7500 test 3/10 complete.
+  N=7500 test 4/10 complete.
+  N=7500 test 5/10 complete.
+  N=7500 test 6/10 complete.
+  N=7500 test 7/10 complete.
+  N=7500 test 8/10 complete.
+  N=7500 test 9/10 complete.
+  N=7500 test 10/10 complete.
+
+N=7600, edges=22507, mean degree=5.923; warming up each method.
+  N=7600 test 1/10 complete.
+  N=7600 test 2/10 complete.
+  N=7600 test 3/10 complete.
+  N=7600 test 4/10 complete.
+  N=7600 test 5/10 complete.
+  N=7600 test 6/10 complete.
+  N=7600 test 7/10 complete.
+  N=7600 test 8/10 complete.
+  N=7600 test 9/10 complete.
+  N=7600 test 10/10 complete.
+
+N=7700, edges=22725, mean degree=5.903; warming up each method.
+  N=7700 test 1/10 complete.
+  N=7700 test 2/10 complete.
+  N=7700 test 3/10 complete.
+  N=7700 test 4/10 complete.
+  N=7700 test 5/10 complete.
+  N=7700 test 6/10 complete.
+  N=7700 test 7/10 complete.
+  N=7700 test 8/10 complete.
+  N=7700 test 9/10 complete.
+  N=7700 test 10/10 complete.
+
+N=7800, edges=22770, mean degree=5.838; warming up each method.
+  N=7800 test 1/10 complete.
+  N=7800 test 2/10 complete.
+  N=7800 test 3/10 complete.
+  N=7800 test 4/10 complete.
+  N=7800 test 5/10 complete.
+  N=7800 test 6/10 complete.
+  N=7800 test 7/10 complete.
+  N=7800 test 8/10 complete.
+  N=7800 test 9/10 complete.
+  N=7800 test 10/10 complete.
+
+N=7900, edges=23336, mean degree=5.908; warming up each method.
+  N=7900 test 1/10 complete.
+  N=7900 test 2/10 complete.
+  N=7900 test 3/10 complete.
+  N=7900 test 4/10 complete.
+  N=7900 test 5/10 complete.
+  N=7900 test 6/10 complete.
+  N=7900 test 7/10 complete.
+  N=7900 test 8/10 complete.
+  N=7900 test 9/10 complete.
+  N=7900 test 10/10 complete.
+
+N=8000, edges=23781, mean degree=5.945; warming up each method.
+  N=8000 test 1/10 complete.
+  N=8000 test 2/10 complete.
+  N=8000 test 3/10 complete.
+  N=8000 test 4/10 complete.
+  N=8000 test 5/10 complete.
+  N=8000 test 6/10 complete.
+  N=8000 test 7/10 complete.
+  N=8000 test 8/10 complete.
+  N=8000 test 9/10 complete.
+  N=8000 test 10/10 complete.
+
+N=8100, edges=24161, mean degree=5.966; warming up each method.
+  N=8100 test 1/10 complete.
+  N=8100 test 2/10 complete.
+  N=8100 test 3/10 complete.
+  N=8100 test 4/10 complete.
+  N=8100 test 5/10 complete.
+  N=8100 test 6/10 complete.
+  N=8100 test 7/10 complete.
+  N=8100 test 8/10 complete.
+  N=8100 test 9/10 complete.
+  N=8100 test 10/10 complete.
+
+N=8200, edges=24416, mean degree=5.955; warming up each method.
+  N=8200 test 1/10 complete.
+  N=8200 test 2/10 complete.
+  N=8200 test 3/10 complete.
+  N=8200 test 4/10 complete.
+  N=8200 test 5/10 complete.
+  N=8200 test 6/10 complete.
+  N=8200 test 7/10 complete.
+  N=8200 test 8/10 complete.
+  N=8200 test 9/10 complete.
+  N=8200 test 10/10 complete.
+
+N=8300, edges=24430, mean degree=5.887; warming up each method.
+  N=8300 test 1/10 complete.
+  N=8300 test 2/10 complete.
+  N=8300 test 3/10 complete.
+  N=8300 test 4/10 complete.
+  N=8300 test 5/10 complete.
+  N=8300 test 6/10 complete.
+  N=8300 test 7/10 complete.
+  N=8300 test 8/10 complete.
+  N=8300 test 9/10 complete.
+  N=8300 test 10/10 complete.
+
+N=8400, edges=25070, mean degree=5.969; warming up each method.
+  N=8400 test 1/10 complete.
+  N=8400 test 2/10 complete.
+  N=8400 test 3/10 complete.
+  N=8400 test 4/10 complete.
+  N=8400 test 5/10 complete.
+  N=8400 test 6/10 complete.
+  N=8400 test 7/10 complete.
+  N=8400 test 8/10 complete.
+  N=8400 test 9/10 complete.
+  N=8400 test 10/10 complete.
+
+N=8500, edges=25175, mean degree=5.924; warming up each method.
+  N=8500 test 1/10 complete.
+  N=8500 test 2/10 complete.
+  N=8500 test 3/10 complete.
+  N=8500 test 4/10 complete.
+  N=8500 test 5/10 complete.
+  N=8500 test 6/10 complete.
+  N=8500 test 7/10 complete.
+  N=8500 test 8/10 complete.
+  N=8500 test 9/10 complete.
+  N=8500 test 10/10 complete.
+
+N=8600, edges=25768, mean degree=5.993; warming up each method.
+  N=8600 test 1/10 complete.
+  N=8600 test 2/10 complete.
+  N=8600 test 3/10 complete.
+  N=8600 test 4/10 complete.
+  N=8600 test 5/10 complete.
+  N=8600 test 6/10 complete.
+  N=8600 test 7/10 complete.
+  N=8600 test 8/10 complete.
+  N=8600 test 9/10 complete.
+  N=8600 test 10/10 complete.
+
+N=8700, edges=25910, mean degree=5.956; warming up each method.
+  N=8700 test 1/10 complete.
+  N=8700 test 2/10 complete.
+  N=8700 test 3/10 complete.
+  N=8700 test 4/10 complete.
+  N=8700 test 5/10 complete.
+  N=8700 test 6/10 complete.
+  N=8700 test 7/10 complete.
+  N=8700 test 8/10 complete.
+  N=8700 test 9/10 complete.
+  N=8700 test 10/10 complete.
+
+N=8800, edges=26135, mean degree=5.940; warming up each method.
+  N=8800 test 1/10 complete.
+  N=8800 test 2/10 complete.
+  N=8800 test 3/10 complete.
+  N=8800 test 4/10 complete.
+  N=8800 test 5/10 complete.
+  N=8800 test 6/10 complete.
+  N=8800 test 7/10 complete.
+  N=8800 test 8/10 complete.
+  N=8800 test 9/10 complete.
+  N=8800 test 10/10 complete.
+
+N=8900, edges=26353, mean degree=5.922; warming up each method.
+  N=8900 test 1/10 complete.
+  N=8900 test 2/10 complete.
+  N=8900 test 3/10 complete.
+  N=8900 test 4/10 complete.
+  N=8900 test 5/10 complete.
+  N=8900 test 6/10 complete.
+  N=8900 test 7/10 complete.
+  N=8900 test 8/10 complete.
+  N=8900 test 9/10 complete.
+  N=8900 test 10/10 complete.
+
+N=9000, edges=26603, mean degree=5.912; warming up each method.
+  N=9000 test 1/10 complete.
+  N=9000 test 2/10 complete.
+  N=9000 test 3/10 complete.
+  N=9000 test 4/10 complete.
+  N=9000 test 5/10 complete.
+  N=9000 test 6/10 complete.
+  N=9000 test 7/10 complete.
+  N=9000 test 8/10 complete.
+  N=9000 test 9/10 complete.
+  N=9000 test 10/10 complete.
+
+N=9100, edges=26946, mean degree=5.922; warming up each method.
+  N=9100 test 1/10 complete.
+  N=9100 test 2/10 complete.
+  N=9100 test 3/10 complete.
+  N=9100 test 4/10 complete.
+  N=9100 test 5/10 complete.
+  N=9100 test 6/10 complete.
+  N=9100 test 7/10 complete.
+  N=9100 test 8/10 complete.
+  N=9100 test 9/10 complete.
+  N=9100 test 10/10 complete.
+
+N=9200, edges=27254, mean degree=5.925; warming up each method.
+  N=9200 test 1/10 complete.
+  N=9200 test 2/10 complete.
+  N=9200 test 3/10 complete.
+  N=9200 test 4/10 complete.
+  N=9200 test 5/10 complete.
+  N=9200 test 6/10 complete.
+  N=9200 test 7/10 complete.
+  N=9200 test 8/10 complete.
+  N=9200 test 9/10 complete.
+  N=9200 test 10/10 complete.
+
+N=9300, edges=27752, mean degree=5.968; warming up each method.
+  N=9300 test 1/10 complete.
+  N=9300 test 2/10 complete.
+  N=9300 test 3/10 complete.
+  N=9300 test 4/10 complete.
+  N=9300 test 5/10 complete.
+  N=9300 test 6/10 complete.
+  N=9300 test 7/10 complete.
+  N=9300 test 8/10 complete.
+  N=9300 test 9/10 complete.
+  N=9300 test 10/10 complete.
+
+N=9400, edges=28059, mean degree=5.970; warming up each method.
+  N=9400 test 1/10 complete.
+  N=9400 test 2/10 complete.
+  N=9400 test 3/10 complete.
+  N=9400 test 4/10 complete.
+  N=9400 test 5/10 complete.
+  N=9400 test 6/10 complete.
+  N=9400 test 7/10 complete.
+  N=9400 test 8/10 complete.
+  N=9400 test 9/10 complete.
+  N=9400 test 10/10 complete.
+
+N=9500, edges=28233, mean degree=5.944; warming up each method.
+  N=9500 test 1/10 complete.
+  N=9500 test 2/10 complete.
+  N=9500 test 3/10 complete.
+  N=9500 test 4/10 complete.
+  N=9500 test 5/10 complete.
+  N=9500 test 6/10 complete.
+  N=9500 test 7/10 complete.
+  N=9500 test 8/10 complete.
+  N=9500 test 9/10 complete.
+  N=9500 test 10/10 complete.
+
+N=9600, edges=28503, mean degree=5.938; warming up each method.
+  N=9600 test 1/10 complete.
+  N=9600 test 2/10 complete.
+  N=9600 test 3/10 complete.
+  N=9600 test 4/10 complete.
+  N=9600 test 5/10 complete.
+  N=9600 test 6/10 complete.
+  N=9600 test 7/10 complete.
+  N=9600 test 8/10 complete.
+  N=9600 test 9/10 complete.
+  N=9600 test 10/10 complete.
+
+N=9700, edges=28930, mean degree=5.965; warming up each method.
+  N=9700 test 1/10 complete.
+  N=9700 test 2/10 complete.
+  N=9700 test 3/10 complete.
+  N=9700 test 4/10 complete.
+  N=9700 test 5/10 complete.
+  N=9700 test 6/10 complete.
+  N=9700 test 7/10 complete.
+  N=9700 test 8/10 complete.
+  N=9700 test 9/10 complete.
+  N=9700 test 10/10 complete.
+
+N=9800, edges=28966, mean degree=5.911; warming up each method.
+  N=9800 test 1/10 complete.
+  N=9800 test 2/10 complete.
+  N=9800 test 3/10 complete.
+  N=9800 test 4/10 complete.
+  N=9800 test 5/10 complete.
+  N=9800 test 6/10 complete.
+  N=9800 test 7/10 complete.
+  N=9800 test 8/10 complete.
+  N=9800 test 9/10 complete.
+  N=9800 test 10/10 complete.
+
+N=9900, edges=29616, mean degree=5.983; warming up each method.
+  N=9900 test 1/10 complete.
+  N=9900 test 2/10 complete.
+  N=9900 test 3/10 complete.
+  N=9900 test 4/10 complete.
+  N=9900 test 5/10 complete.
+  N=9900 test 6/10 complete.
+  N=9900 test 7/10 complete.
+  N=9900 test 8/10 complete.
+  N=9900 test 9/10 complete.
+  N=9900 test 10/10 complete.
+
+N=10000, edges=29443, mean degree=5.889; warming up each method.
+  N=10000 test 1/10 complete.
+  N=10000 test 2/10 complete.
+  N=10000 test 3/10 complete.
+  N=10000 test 4/10 complete.
+  N=10000 test 5/10 complete.
+  N=10000 test 6/10 complete.
+  N=10000 test 7/10 complete.
+  N=10000 test 8/10 complete.
+  N=10000 test 9/10 complete.
+  N=10000 test 10/10 complete.
+
+Runtime comparison complete: /Users/devin/Desktop/APT_IEEE_Main_Compare 2/Runtime_20261026_094426_512/Results_runtime.mat

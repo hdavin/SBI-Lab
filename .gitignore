@@ -1,0 +1,21 @@
+.DS_Store
+
+# Git LFS upload: local/transient files
+Thumbs.db
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+/runtime/
+*.pyc
+*.pyo
+*.asv
+*~
+*.tmp
+*.tmp.mat
+*.next.mat
+.env
+.env.*
+!.env.example
+/config/password_recovery.json

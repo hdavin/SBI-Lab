@@ -1,0 +1,8 @@
+错误使用 cd
+无法将当前文件夹更改为
+'/Users/devin/Desktop/APT_IEEE_Main_Compare/LIoT/Clustering_comparison_results/theta_row_01_K_2' (名称
+不存在或不是文件夹)。
+
+出错 main_compare_clustering (第 404 行)
+                    cd(originalDirectory);
+                    ^^^^^^^^^^^^^^^^^^^^^
