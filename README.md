@@ -243,8 +243,6 @@ main_plot_APT_IEEE.m                      Redraw existing E4/E5 results
         └── apt_scientific_style.m        Supply default font/style values
 ```
 
-This entry does not simulate attacks, fit parameters or run posterior inference. Missing-summary reconstruction explicitly disables plotting before the final replot, avoiding duplicate figure generation.
-
 ## Other code
 
 ### A. `sensitive_analysis.m` — E3, E6, E7 and E9
@@ -365,8 +363,6 @@ These files appear in the trees above; this index summarizes their reusable role
 | `clustering_parallel_config.m`, `exp_parallel_workers.m` | Shared process-worker configuration for community/grid experiments. |
 | `exp_parallel_store.m`, `exp_parallel_value.m`, `exp_parallel_progress.m` | Worker data access and community/grid progress utilities. |
 | `apt_scientific_style.m`, `set_APT_figure_fonts.m`, `save_APT_visible_fig.m` | Shared plotting style, figure-wide fonts and editable FIG saving. |
-
-`apt_sensitive_topology.m` is a separate older helper for adding spurious observed links while retaining the true attack graph. No caller was found among the current main entries. It is different from `apt_sensitive_degree_network.m`, which edits the true network used for both attack generation and inference.
 
 ### E. Verification code
 
