@@ -243,8 +243,6 @@ main_plot_APT_IEEE.m                      Redraw existing E4/E5 results
         └── apt_scientific_style.m        Supply default font/style values
 ```
 
-This entry does not simulate attacks, fit parameters or run posterior inference. Missing-summary reconstruction explicitly disables plotting before the final replot, avoiding duplicate figure generation.
-
 ## Other code
 
 ### A. `sensitive_analysis.m` — E3, E6, E7 and E9
@@ -366,8 +364,6 @@ These files appear in the trees above; this index summarizes their reusable role
 | `exp_parallel_store.m`, `exp_parallel_value.m`, `exp_parallel_progress.m` | Worker data access and community/grid progress utilities. |
 | `apt_scientific_style.m`, `set_APT_figure_fonts.m`, `save_APT_visible_fig.m` | Shared plotting style, figure-wide fonts and editable FIG saving. |
 
-`apt_sensitive_topology.m` is a separate older helper for adding spurious observed links while retaining the true attack graph. No caller was found among the current main entries. It is different from `apt_sensitive_degree_network.m`, which edits the true network used for both attack generation and inference.
-
 ### E. Verification code
 
 | File | Purpose / current limitation |
@@ -419,6 +415,6 @@ R = main_APT_compare(projectRoot, struct('Experiments', [3 4]));
 
 The project uses MATLAB graph/table/export functions and Java-based hashing/path helpers. K-means-based comparisons require Statistics and Machine Learning Toolbox. Parallel Computing Toolbox is optional for supported serial-fallback paths. No uniform minimum MATLAB release is declared.
 
-The MATLAB defaults differ from SBI Lab: beta and lambda each use `linspace(2,9,9)`; general posterior sampling uses burn-in 2000, 1000 retained samples per chain, thinning 3 and two chains. [E6](#e6) known-false-alarm test sampling uses burn-in 4000, 2000 retained samples per chain and four chains.
+Beta and lambda each use `linspace(2,9,9)`; general posterior sampling uses burn-in 2000, 1000 retained samples per chain, thinning 3 and two chains. [E6](#e6) known-false-alarm test sampling uses burn-in 4000, 2000 retained samples per chain and four chains.
 
 `MSEAll` evaluates all devices; the main legacy `MSE` field evaluates unreported devices. [E5](#e5)-associated `TotalIdentifiedRiskLoss` covers all truly compromised devices, whereas `HiddenIdentifiedRiskLoss` in [E9](#e9) and the corresponding metric in [E10](#e10) cover only truly compromised devices without alarms. [E8](#e8) also restricts its probability distributions to that hidden-compromised subset.
