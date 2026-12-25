@@ -460,3 +460,9 @@ The project uses MATLAB graph/table/export functions and Java-based hashing/path
 Beta and lambda each use `linspace(2,9,9)`; general posterior sampling uses burn-in 2000, 1000 retained samples per chain, thinning 3 and two chains. [E6](#e6) known-false-alarm test sampling uses burn-in 4000, 2000 retained samples per chain and four chains.
 
 `MSEAll` evaluates all devices; the main legacy `MSE` field evaluates unreported devices. [E5](#e5)-associated `TotalIdentifiedRiskLoss` covers all truly compromised devices, whereas `HiddenIdentifiedRiskLoss` in [E9](#e9) and the corresponding metric in [E10](#e10) cover only truly compromised devices without alarms. [E8](#e8) also restricts its probability distributions to that hidden-compromised subset.
+
+## Authors and Contact
+
+**Da-Wen Huang**  
+College of Computer Science, Sichuan Normal University, China  
+Email: [hdawen@sicnu.edu.cn](mailto:hdawen@sicnu.edu.cn)
