@@ -1,6 +1,48 @@
-# APT Experiments: Main Entry Points and Code Structure
+## 🌐 Important Notice: Online Access to SBI Lab
 
-This repository contains the MATLAB experiments for APT alarm-community decomposition, structural hidden-core identification, and Structure-Based Inference (SBI) of device compromise probabilities. The SBI Lab web application is maintained separately.
+The APT detection platform **SBI Lab** is available through two access points. Please select the appropriate URL based on your network location.
+
+| Users | Access URL |
+|---|---|
+| 🇨🇳 Users in Mainland China | [https://apt-detection.iepose.cn](https://apt-detection.iepose.cn) |
+| 🌍 Global Users | [https://23.83.225.216:8443](https://23.83.225.216:8443) |
+
+> [!WARNING]
+> Users accessing SBI Lab from outside Mainland China may encounter an
+> **HTTP 404 – Page Not Found** error when visiting the original domain.
+> If you experience this issue, please use the following global access URL:
+>
+> **🌍 [https://23.83.225.216:8443](https://23.83.225.216:8443)**
+>
+> Please ensure that the `https://` prefix and port `8443` are included.
+
+### Regional Access Restrictions
+
+The original network tunneling service provider imposes geographical access restrictions on connections originating outside Mainland China. Consequently, international users may be unable to access the original domain, even when SBI Lab is operating normally.
+
+### Global Access Solution
+
+To ensure reliable access for international researchers, reviewers, and other users, we have deployed an independent HTTPS reverse proxy on a public server. The proxy connects to the original application server through an encrypted private network.
+
+Both access points connect to the same SBI Lab instance and provide identical application functionality, experimental environments, and computational resources.
+
+- **No additional installation:** Access SBI Lab directly through a web browser without installing additional software or a VPN.
+- **Secure communication:** Both access points support HTTPS encryption.
+- **Unified user accounts:** Existing users can sign in with the same credentials through either access point.
+- **Consistent experimental environment:** Both access points share the same algorithms, datasets, experimental records, and computational resources.
+
+> [!NOTE]
+> The global access URL is provided as an alternative entry point to the
+> original SBI Lab platform. Switching between the two URLs does not affect
+> existing user accounts, experimental configurations, or previously generated results.
+
+---
+
+## 🧪 Experimental Code and Reproducibility
+
+This GitHub repository contains the source code for the experimental component of our research on Advanced Persistent Threat (APT) source detection and inference.
+
+The repository is intended to facilitate experimental reproduction, algorithmic evaluation, and further research. It provides the implementations and supporting materials used to conduct the experiments reported in our paper.
 
 ## Experiments in manuscript order
 
