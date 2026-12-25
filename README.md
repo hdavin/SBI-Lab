@@ -463,6 +463,6 @@ Beta and lambda each use `linspace(2,9,9)`; general posterior sampling uses burn
 
 ## Authors and Contact
 
-**Da-Wen Huang**  Ph.D., Associate Professor
+**Da-Wen Huang**, Ph.D., Associate Professor, 
 College of Computer Science, Sichuan Normal University, China  
 Email: [hdawen@sicnu.edu.cn](mailto:hdawen@sicnu.edu.cn)
